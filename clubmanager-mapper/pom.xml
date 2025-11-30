@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 父POM -->
+    <parent>
+        <groupId>com.club</groupId>
+        <artifactId>clubmanager-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>clubmanager-mapper</artifactId>
+    <name>clubmanager-mapper</name>
+    <description>社团管理系统 - 数据访问层模块</description>
+
+    <dependencies>
+        <!-- 依赖 Entity 模块 -->
+        <dependency>
+            <groupId>com.club</groupId>
+            <artifactId>clubmanager-entity</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+
+        <!-- MyBatis-Plus -->
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-boot-starter</artifactId>
+        </dependency>
+
+        <!-- MySQL 驱动 -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+        </dependency>
+
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+</project>

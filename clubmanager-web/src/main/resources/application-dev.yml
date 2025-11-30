@@ -1,0 +1,17 @@
+# ===================================
+# 开发环境配置
+# ===================================
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/clubmanager_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+    username: root
+    password: root
+
+# 日志级别
+logging:
+  level:
+    root: INFO
+    com.club: DEBUG
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{50} - %msg%n'
